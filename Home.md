@@ -22,6 +22,10 @@
 
 [Team 8](https://github.com/paceuniversity/cs389f2019team8/wiki)
 
+**Rubrics**
+
+[Rubrics for project evaluation](http://csis.pace.edu/home/scharff/public_html/cs3892019/CS389_Rubric_v4_May_2018-forstudents.xlsx)
+
 **Templates**
 
 * [Idea proposal ](http://csis.pace.edu/~scharff/cs3892019/ideaproposal2019.doc)
@@ -34,9 +38,9 @@
 * [Scrum template](http://csis.pace.edu/~scharff/gsd2016/ScrumTemplate2016.docx)
 * [Demo & retrospective template](http://csis.pace.edu/~scharff/gsd2016/Demo%20and%20Retrospective%20Template2016.docx)
 * [GitHub organization](http://csis.pace.edu/~scharff/gsd2016/GitHubOrganization2016.docx)
-* [Presentation outline and Poster - **2019**](http://csis.pace.edu/~scharff/cs3892019/presentationoutline2019.docx)
-* [Presentation outline and Poster - before 2019](http://csis.pace.edu/~scharff/cs3892018/presentationoutline2108.docx)
+* [Presentation outline and Poster](http://csis.pace.edu/~scharff/cs3892019/presentationoutline2019.docx) (To be updated)
 * [Reflection on the software process](http://csis.pace.edu/~scharff/cs3892018/softwarereflection2018.docx)
+* [Rubrics](http://csis.pace.edu/~scharff/cs3892018/softwarereflection2018.docx)
 
 ## Projects of previous years
 
