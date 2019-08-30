@@ -1,10 +1,10 @@
 # Welcome to the cs389f2019 wiki!
 
-**Calendar**
+## Calendar
 
 ![calendar](TBD)
 
-**Projects**
+## Projects
 
 [Team 1](https://github.com/paceuniversity/cs389f2019team1/wiki)
 
@@ -22,11 +22,11 @@
 
 [Team 8](https://github.com/paceuniversity/cs389f2019team8/wiki)
 
-**Rubrics**
+## Rubrics
 
 [Rubrics for project evaluation](http://csis.pace.edu/home/scharff/public_html/cs3892019/CS389_Rubric_v4_May_2018-forstudents.xlsx)
 
-**Templates**
+## Templates
 
 * [Idea proposal ](http://csis.pace.edu/~scharff/cs3892019/ideaproposal2019.doc)
 * [Wiki content](http://csis.pace.edu/~scharff/gsd2016/WikiTemplate2017.docx)
