@@ -24,7 +24,7 @@
 
 ## Rubrics
 
-[Rubrics for project evaluation](http://csis.pace.edu/home/scharff/public_html/cs3892019/CS389_Rubric_v4_May_2018-forstudents.xlsx)
+[Rubrics for project evaluation](http://csis.pace.edu/~scharff/cs3892019/CS389_Rubric_v4_May_2018-forstudents.xlsx)
 
 ## Templates
 
@@ -40,7 +40,7 @@
 * [GitHub organization](http://csis.pace.edu/~scharff/gsd2016/GitHubOrganization2016.docx)
 * [Presentation outline and Poster](http://csis.pace.edu/~scharff/cs3892019/presentationoutline2019.docx) (To be updated)
 * [Reflection on the software process](http://csis.pace.edu/~scharff/cs3892018/softwarereflection2018.docx)
-* [Rubrics](http://csis.pace.edu/~scharff/cs3892018/softwarereflection2018.docx)
+
 
 ## Projects of previous years
 
