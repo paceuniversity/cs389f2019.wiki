@@ -54,9 +54,20 @@
 
 ## References
 
+* Use Lynda.com (free from Pace)
 * Process
   * [XP Game](http://www.agilebelgium.be/xpgame/)
   * [Scrum Primer](http://www.scrumprimer.org/)
   * [Pair Programming](https://collaboration.csc.ncsu.edu/laurie/Papers/Kindergarten.PDF)
+* Android
+  * [Android Studio](http://developer.android.com/tools/studio/index.html)
+  * [Build your first Android app](https://developer.android.com/training/basics/firstapp/index.html) (tutorial by Google)
+  * [Android codelab by Google](https://codelabs.developers.google.com/?cat=Android)
+* GitHub
+  * [GitHub exercise](http://csis.pace.edu/~scharff/cs3892019/GitHubExercise.docx)
+  * [GitHub on Lynda.com](http://bit.ly/gitpacelynda)
+  * [Dr. Scharff's slide](http://bit.ly/githubslides2017)
 
 ## Management
+ 
+* [Spreadsheet for course management](https://docs.google.com/spreadsheets/d/17VW3oL5CGVAGXCqL1XLR8EK87lfvamejHp9URepUWqU/edit?usp=sharing)
