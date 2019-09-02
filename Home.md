@@ -2,7 +2,7 @@
 
 ## Calendar
 
-![calendar](http://csis.pace.edu/~scharff/cs3892019/fall2019cs389schedule70.png)
+![calendar](http://csis.pace.edu/~scharff/cs3892019/fall2019cs389schedule.png)
 
 ## Projects
 
