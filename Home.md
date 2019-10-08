@@ -6,7 +6,7 @@
 
 ## Projects
 
-[Team 1](https://github.com/paceuniversity/cs389f2019team1/wiki)
+[Team 1](https://github.com/kenziedolish/wonderwomen/wiki) Pinhole
 
 [Team 2](https://github.com/paceuniversity/cs389f2019team2/wiki)
 
