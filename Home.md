@@ -8,11 +8,11 @@
 
 [Team 1](https://github.com/kenziedolish/wonderwomen/wiki) Pinhole
 
-[Team 2](https://github.com/paceuniversity/cs389f2019team2/wiki)
+[Team 2](https://github.com/lirikbrucaj/softwareengineeringproject/wiki) Avengers
 
-[Team 3](https://github.com/paceuniversity/cs389f2019team3/wiki)
+[Team 3](https://github.com/rharris8198/SilverKisses/wiki) Silver Kisses
 
-[Team 4](https://github.com/paceuniversity/cs389f2019team4/wiki)
+[Team 4](https://github.com/sy545846841/cs389) Les Autres
 
 ## Rubrics
 
